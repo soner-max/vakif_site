@@ -1,0 +1,6 @@
+{
+  "name": "Onyedi Eylül Kültür Eğitim Vakfı",
+  "description": "Onyedi Eylül Kültür Eğitim Vakfı ve Medreseleri resmi web platformu. Haftalık ders programı, görsel vecizeler ve vakıf faaliyetleri.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
