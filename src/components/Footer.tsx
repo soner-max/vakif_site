@@ -26,21 +26,18 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 <span className="block text-base sm:text-lg font-bold tracking-tight text-white">
                   {CONTACT_INFO.foundationName}
                 </span>
-                <span className="block text-[11px] font-medium tracking-wider uppercase text-neutral-400 -mt-0.5">
-                  Manevi İlimler & Medreseler
-                </span>
+                
               </div>
             </div>
 
             <p className="text-xs sm:text-sm text-neutral-400 leading-relaxed max-w-sm">
-              Risale-i Nur Külliyatı tefsirleri rehberliğinde akıl ve kalbi birleştiren,
-              tahkikî imanın neşrine ve ahlak-ı İslamiye terbiyesine vakfedilmiş ilim ve irfan ocağı.
+              Milli, ahlaki, dini ve tarihi esaslara bağlı kalarak fertlerin şahsiyet kazanmasını sağlamak; pozitif fen bilimleri ile donatılmış, ilim, kültür ve manevi değerlere sahip bireylerin yetişmesi için ticari amaç gütmeyen her türlü yardım, imkan ve teşebbüste bulunmaktır.
             </p>
 
             <div className="pt-2 flex items-center gap-3 text-xs text-neutral-400">
               <span className="font-mono text-neutral-300">T.C. Vakıflar Genel Müdürlüğü</span>
               <span aria-hidden="true">·</span>
-              <span>Kayıtlı Hayır Vakfı</span>
+              
             </div>
           </div>
 
@@ -161,9 +158,6 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
         <div className="pt-8 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
           <div>
             © {new Date().getFullYear()} {CONTACT_INFO.foundationName}. Tüm hakları mahfuzdur.
-          </div>
-          <div className="flex items-center gap-2 italic text-neutral-400">
-            <span>“El-mer'u me'a men ehabbe” · Sevilen ile beraber olunur.</span>
           </div>
         </div>
       </div>

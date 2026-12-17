@@ -9,6 +9,7 @@ import { ReadingCamps } from './components/ReadingCamps';
 import { Corporate } from './components/Corporate';
 import { ContactSection } from './components/ContactSection';
 import { AnnouncementsView } from './components/AnnouncementsView';
+import { HatimProgram } from './components/HatimProgram';
 import { QuoteDownloadModal } from './components/QuoteDownloadModal';
 import { Footer } from './components/Footer';
 import { WEEKLY_LESSONS } from './data/mockData';
@@ -83,6 +84,10 @@ export default function App() {
 
         {currentTarget === 'lessons-camps' && (
           <ReadingCamps />
+        )}
+
+        {currentTarget === 'media-hatim' && (
+          <HatimProgram />
         )}
 
         {currentTarget === 'media-announcements' && (

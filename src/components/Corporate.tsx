@@ -63,7 +63,7 @@ export const Corporate: React.FC<CorporateProps> = ({ subSection = 'about' }) =>
               Hizmet Alanlarımız
             </div>
             <h3 className="text-2xl sm:text-3xl font-bold text-neutral-900 dark:text-neutral-100">
-              Medresemiz ve Tesislerimiz
+              Medreselerimiz
             </h3>
             <p className="mt-3 text-sm text-neutral-600 dark:text-neutral-400">
               {CONTACT_INFO.foundationName} bünyesinde hizmet veren merkezimiz ve medrese şubelerimiz.

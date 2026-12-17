@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { Download, Copy, Check, Sparkles, Quote as QuoteIcon } from 'lucide-react';
+import { Download, Copy, Check, Quote as QuoteIcon } from 'lucide-react';
 import { Quote } from '../types';
-import { DAILY_QUOTES, QUOTE_CANVAS_IMAGE } from '../data/mockData';
+import { DAILY_QUOTES } from '../data/mockData';
 
 interface VisualQuotesProps {
   onOpenQuoteModal: (quote: Quote) => void;
@@ -63,32 +63,28 @@ export const VisualQuotes: React.FC<VisualQuotesProps> = ({ onOpenQuoteModal }) 
           {filteredQuotes.map((quote) => (
             <div
               key={quote.id}
-              className="relative bg-white dark:bg-[#1c1c1e] rounded-2xl border border-[#e7e5e4] dark:border-neutral-800 shadow-sm overflow-hidden flex flex-col justify-between group hover:border-[#780202] dark:hover:border-neutral-600 transition-all"
+              className="bg-white dark:bg-[#1c1c1e] rounded-2xl border border-[#e7e5e4] dark:border-neutral-800 shadow-sm overflow-hidden flex flex-col justify-between group hover:border-[#780202] dark:hover:border-neutral-600 transition-all"
             >
-              <div className="h-28 relative overflow-hidden bg-[#780202] flex items-center justify-center p-4">
-                <img
-                  src={QUOTE_CANVAS_IMAGE}
-                  alt="Vecize Arka Plan Deseni"
-                  referrerPolicy="no-referrer"
-                  className="absolute inset-0 w-full h-full object-cover opacity-20"
-                />
-                <QuoteIcon className="relative w-10 h-10 text-white/40" />
-                <span className="absolute top-3 right-3 text-[10px] uppercase font-bold tracking-widest text-white bg-black/40 px-2 py-0.5 rounded">
-                  {quote.topic}
-                </span>
-              </div>
+              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between">
+                <div>
+                  <div className="flex items-center justify-between gap-2 mb-3">
+                    <span className="text-[10px] uppercase font-bold tracking-widest text-[#780202] dark:text-neutral-300 bg-[#780202]/10 dark:bg-neutral-800 px-2 py-0.5 rounded">
+                      {quote.topic}
+                    </span>
+                    <QuoteIcon className="w-4 h-4 text-[#780202]/40 dark:text-neutral-500" />
+                  </div>
 
-              <div className="p-6 flex-1 flex flex-col justify-between">
-                <blockquote className="text-base sm:text-lg text-neutral-900 dark:text-neutral-100 leading-relaxed italic font-medium">
-                  “{quote.text}”
-                </blockquote>
+                  <blockquote className="text-base sm:text-lg text-neutral-900 dark:text-neutral-100 leading-relaxed italic font-medium">
+                    “{quote.text}”
+                  </blockquote>
+                </div>
 
-                <div className="mt-5 pt-3 border-t border-[#e7e5e4] dark:border-neutral-800 text-xs font-bold text-[#780202] dark:text-neutral-300">
+                <div className="mt-4 pt-3 border-t border-[#e7e5e4] dark:border-neutral-800 text-xs font-bold text-[#780202] dark:text-neutral-300">
                   — {quote.source}
                 </div>
               </div>
 
-              <div className="px-6 py-3.5 bg-[#fafaf9] dark:bg-neutral-850/60 border-t border-[#e7e5e4] dark:border-neutral-800 flex items-center justify-between">
+              <div className="px-4 py-2.5 bg-[#fafaf9] dark:bg-neutral-850/60 border-t border-[#e7e5e4] dark:border-neutral-800 flex items-center justify-between">
                 <button
                   onClick={() => handleCopy(quote)}
                   className="flex items-center gap-1.5 text-xs font-medium text-neutral-600 dark:text-neutral-400 hover:text-neutral-900 dark:hover:text-neutral-200 transition-colors cursor-pointer"

@@ -93,11 +93,11 @@ export const HeroDailyQuote: React.FC<HeroDailyQuoteProps> = ({
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-neutral-900 dark:text-neutral-100 leading-tight">
             Akıl ve Kalbin İttihadıyla <br className="hidden sm:inline" />
-            <span className="text-[#780202] dark:text-white">Hakikat İlmine</span> Yolculuk
+            <span className="text-[#780202] dark:text-white">Hakikata</span> Yolculuk
           </h1>
           <p className="mt-3 text-sm sm:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed max-w-2xl mx-auto">
             Kur’an-ı Kerim tefsiri Risale-i Nur Külliyatı ekseninde haftalık ders halkaları,
-            manevi sohbetler ve tefekkür iklimi.
+            iman dersleri ve programlar.
           </p>
         </div>
 
@@ -280,7 +280,7 @@ export const HeroDailyQuote: React.FC<HeroDailyQuoteProps> = ({
               <Building className="w-6 h-6" />
             </div>
             <h3 className="text-base font-bold text-neutral-900 dark:text-neutral-100">
-              Medresemiz ve Tesislerimiz
+              Medreselerimiz
             </h3>
             <p className="text-xs sm:text-sm text-neutral-600 dark:text-neutral-400 mt-1.5 leading-relaxed">
               Ana Vakıf, İhlas Medresesi, Uhuvvet Medresesi ve yapımı süren Nursite yerleşkemiz.
